@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+
+# Leftovers from earlier clients' invitations: kept locally, never published
+/code.gs
+/src/App_copy.tsx
+/src/IntroVideo_copy.tsx
+/public/og-portrait.jpg
+/public/Gemini_Generated_Image_*.jpg
+/public/Illustrated South Asian Wedding Portrait.png
+/matches.txt
+/no-font*.txt
+/true-sinhala.txt
+/with-sinhala.txt
