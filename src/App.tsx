@@ -169,10 +169,6 @@ export default function WeddingInvitation() {
   const introVideoRef = React.useRef<HTMLVideoElement>(null);
 
   const submitToGoogleSheet = async (payload: Record<string, string>) => {
-    if (!GOOGLE_SCRIPT_URL) {
-      throw new Error("Google Script URL is not configured");
-    }
-
     const response = await fetch(GOOGLE_SCRIPT_URL, {
       method: "POST",
       body: new URLSearchParams(payload),

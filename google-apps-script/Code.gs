@@ -9,7 +9,7 @@
  *   1. Open the spreadsheet > Extensions > Apps Script, and paste this whole file.
  *   2. Choose "setup" in the toolbar, click Run, and allow access. Both sheets appear.
  *   3. Deploy > New deployment > Web app. Execute as: Me. Who has access: Anyone.
- *   4. Copy the URL ending in /exec into SCRIPT_URL in src/config.ts.
+ *   4. Copy the URL ending in /exec into GOOGLE_SCRIPT_URL in src/config.ts.
  */
 
 const SPREADSHEET_ID = '1poNa982ozvLGNb73vmM2pQQIycxKDebS8AGEMFoWKC8';

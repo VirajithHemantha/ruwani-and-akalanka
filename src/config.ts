@@ -39,8 +39,6 @@ export const INVITATION = {
   },
 } as const;
 
-// Paste the Apps Script web app URL (ends in /exec) between the quotes.
-// VITE_GOOGLE_SCRIPT_URL, if set on the host, takes priority.
-const SCRIPT_URL = "";
-
-export const GOOGLE_SCRIPT_URL = import.meta.env.VITE_GOOGLE_SCRIPT_URL || SCRIPT_URL;
+// Apps Script web app that saves RSVPs and wishes (source: google-apps-script/Code.gs).
+export const GOOGLE_SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbxPVjZLiAJZtPY1yPq_zNBFeWx-oEKILtVWSflpHKTH39Ww6pOw_ISbW_LA61JRIOkk0w/exec";
