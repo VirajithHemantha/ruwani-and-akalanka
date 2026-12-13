@@ -6,7 +6,7 @@ import { inviteSentence, readGuest } from "./guestLink";
 
 const MAX_RSVP_GUESTS = 10;
 
-const backgroundMusic = "/ssstik.io_1787238853044.mp3";
+const backgroundMusic = "/song.mp3";
 
 function FloatingPetals() {
   const [isLowPowerMode, setIsLowPowerMode] = useState(false);
